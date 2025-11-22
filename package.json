@@ -1,0 +1,28 @@
+{
+  "name": "qly_diem",
+  "version": "1.0.0",
+  "description": "Hệ thống quản lý điểm học tập dựa trên công nghệ Blockchain",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "hardhat",
+    "react",
+    "mongodb"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

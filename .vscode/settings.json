@@ -1,0 +1,19 @@
+{
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/artifacts/**": true,
+    "**/cache/**": true,
+    "**/frontend/build/**": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/artifacts": true,
+    "**/cache": true,
+    "**/frontend/build": true
+  },
+  "files.exclude": {
+    "**/node_modules": true
+  },
+  "editor.largeFileOptimizations": true,
+  "explorer.compactFolders": false
+}
